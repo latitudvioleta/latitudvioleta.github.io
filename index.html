@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Latitud Violeta: investigación, estadística y transformación social para prevenir la violencia contra las mujeres.">
+  <title>Latitud Violeta</title>
+  <style>
+    :root{--violeta:#45275D;--lavanda:#9671B8;--lila:#E7DAF2;--oscuro:#241831;--marfil:#F8F5EF;--blanco:#fff}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;font:16px/1.65 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--oscuro);background:var(--marfil)}
+    header,section,footer{padding:36px max(6vw,20px)}
+    header{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px;background:var(--marfil)}
+    nav{display:flex;gap:20px;flex-wrap:wrap}
+    a{color:inherit}
+    nav a{text-decoration:none;font-size:14px}
+    .brand{letter-spacing:3px;color:var(--violeta)}
+    .hero{background:var(--oscuro);color:var(--blanco);padding-top:90px;padding-bottom:90px}
+    h1{font-size:clamp(38px,6vw,78px);line-height:1.06;max-width:900px;margin:20px 0}
+    h2{font-size:clamp(28px,4vw,38px);line-height:1.2}
+    p{max-width:780px}
+    .tag{letter-spacing:2px;font-size:12px;text-transform:uppercase}
+    .btn{display:inline-block;padding:12px 22px;background:var(--lila);color:var(--oscuro);border-radius:6px;text-decoration:none;font-weight:700;margin:8px 8px 0 0}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+    .card{background:var(--blanco);border:1px solid #ded2e7;border-radius:12px;padding:24px}
+    .soft{background:var(--lila)}
+    .notice{border-left:5px solid var(--lavanda);padding:14px 18px;background:var(--blanco);max-width:780px}
+    button{font:inherit;cursor:pointer;border:1px solid var(--lavanda);background:var(--blanco);padding:8px 14px;border-radius:6px;color:var(--violeta)}
+    button[aria-pressed="true"]{background:var(--violeta);color:var(--blanco)}
+    .bar{background:#d9c9e6;height:14px;border-radius:9px;overflow:hidden}
+    .bar span{display:block;height:100%;background:var(--lavanda)}
+    footer{background:var(--oscuro);color:var(--blanco)}
+    small{color:inherit;opacity:.85}
+    a:focus-visible,button:focus-visible{outline:3px solid var(--lavanda);outline-offset:3px}
+  </style>
+</head>
+<body>
+  <header>
+    <strong class="brand">◉ LATITUD VIOLETA</strong>
+    <nav aria-label="Navegación principal">
+      <a href="#nosotros">Nosotros</a>
+      <a href="#areas">Áreas</a>
+      <a href="#atlas">Observatorio</a>
+      <a href="#comunidad">Comunidad</a>
+      <a href="#sostenibilidad">Sostenibilidad</a>
+      <a href="#ayuda">Orientación</a>
+    </nav>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="tag">Matamoros · Tamaulipas · México</div>
+      <h1>La violencia no tiene fronteras.<br>La transformación tampoco.</h1>
+      <p>Investigación, estadística, educación y acción comunitaria para contribuir a una vida libre de violencia contra las mujeres.</p>
+      <a class="btn" href="#atlas">Explorar observatorio</a>
+      <a class="btn" href="#comunidad">Conocer programas</a>
+    </section>
+    <section id="nosotros">
+      <div class="tag">Nuestra misión</div>
+      <h2>Conocimiento que trasciende fronteras.</h2>
+      <p>Latitud Violeta es una iniciativa científica y social en desarrollo. Buscamos producir evidencia, hacerla comprensible y transformarla en prevención y fortalecimiento comunitario.</p>
+      <div class="grid">
+        <article class="card"><h3>01 / Investigación</h3><p>Generar evidencia científica con principios éticos y perspectiva de género.</p></article>
+        <article class="card"><h3>02 / Estadística</h3><p>Convertir información agregada en indicadores claros, sin comercializar datos personales.</p></article>
+        <article class="card"><h3>03 / Transformación</h3><p>Impulsar prevención, educación, autoestima, autonomía y redes de apoyo.</p></article>
+      </div>
+    </section>
+    <section id="areas" class="soft">
+      <div class="tag">Áreas de desarrollo</div>
+      <h2>Una organización, cinco capacidades</h2>
+      <div class="grid">
+        <article class="card"><h3>Data</h3><p>Observatorio estadístico y visualización responsable.</p></article>
+        <article class="card"><h3>Research</h3><p>Investigación científica y publicaciones.</p></article>
+        <article class="card"><h3>Comunidad</h3><p>Brigadas, talleres y prevención territorial.</p></article>
+        <article class="card"><h3>Academy</h3><p>Cursos y capacitaciones.</p></article>
+        <article class="card"><h3>Consulting</h3><p>Estudios estadísticos y consultoría institucional.</p></article>
+      </div>
+      <p><small>Áreas propuestas en etapa de desarrollo; su presentación no implica que todos los servicios estén operativos.</small></p>
+    </section>
+    <section id="atlas">
+      <div class="tag">Atlas Violeta</div>
+      <h2>Observatorio estadístico</h2>
+      <p class="notice"><strong>Datos de demostración:</strong> las cifras siguientes son ficticias y se muestran únicamente para probar el diseño. No representan a Matamoros ni resultados de una investigación.</p>
+      <button id="b1" aria-pressed="true">Ejemplo de encuesta</button>
+      <button id="b2" aria-pressed="false">Ejemplo de taller</button>
+      <div id="chart" class="card" style="margin-top:20px" aria-live="polite"></div>
+      <p><a href="https://www.inegi.org.mx/programas/endireh/2021/" rel="noopener noreferrer">Consultar fuente oficial ENDIREH · INEGI</a></p>
+    </section>
+    <section id="comunidad" class="soft">
+      <div class="tag">Territorio Violeta</div>
+      <h2>De los datos a la acción</h2>
+      <div class="grid">
+        <article class="card"><h3>Raíces Violetas</h3><p>Programa propuesto para fortalecer autoestima, autonomía, toma de decisiones y participación de las mujeres en la familia y la sociedad.</p></article>
+        <article class="card"><h3>Generación Violeta</h3><p>Prevención de la violencia y construcción de relaciones saludables entre jóvenes.</p></article>
+        <article class="card"><h3>Conexión Violeta</h3><p>Vinculación futura con servicios de atención previamente verificados.</p></article>
+        <article class="card"><h3>Brigadas y talleres</h3><p>Información comunitaria, prevención y reconocimiento de conductas violentas, sin responsabilizar a las víctimas.</p></article>
+      </div>
+      <p><small>Programas propuestos, aún no operativos. Las colaboraciones institucionales se anunciarán solamente cuando estén formalmente confirmadas.</small></p>
+    </section>
+    <section id="sostenibilidad">
+      <div class="tag">Empresas con Latitud</div>
+      <h2>Sostenibilidad con propósito</h2>
+      <div class="grid">
+        <article class="card"><h3>Patrocinios</h3><p>Propuestas de financiamiento para actividades comunitarias gratuitas.</p></article>
+        <article class="card"><h3>Capacitación</h3><p>Prevención del acoso, sensibilización y formación empresarial.</p></article>
+        <article class="card"><h3>Consultoría</h3><p>Diagnósticos estadísticos y evaluación de programas.</p></article>
+      </div>
+      <p>Modelo preliminar. No se comercializarán datos personales ni testimonios de víctimas.</p>
+    </section>
+    <section id="ayuda" class="soft">
+      <div class="tag">Directorio en construcción</div>
+      <h2>Orientación y seguridad</h2>
+      <p>En caso de peligro inmediato en México, llama al <a href="tel:911"><strong>911</strong></a>. Este sitio no ofrece atención de emergencia, asesoría clínica ni recepción de denuncias.</p>
+      <p>El directorio local se incorporará después de verificar los servicios disponibles. No envíes información personal sensible ni testimonios a través de esta página.</p>
+    </section>
+  </main>
+  <footer>
+    <strong>LATITUD VIOLETA</strong>
+    <p>Centro de Investigación, Estadística y Transformación Social.</p>
+    <p>Conocimiento que trasciende fronteras.</p>
+    <small>Prototipo de iniciativa independiente · Matamoros, Tamaulipas, México. Sin formularios, cookies propias ni almacenamiento de datos personales. La disponibilidad legal de la marca está pendiente de verificación.</small>
+  </footer>
+  <script>
+    const sets = [
+      [['Violencia psicológica',48],['Violencia física',28],['Violencia económica',32]],
+      [['Reconoce señales de violencia',82],['Conoce rutas de apoyo',76],['Identifica violencia económica',85]]
+    ];
+    function draw(i){
+      document.getElementById('chart').innerHTML = sets[i].map(([name,value]) =>
+        `<p>${name} <strong>${value}%</strong></p><div class="bar" role="img" aria-label="${name}: ${value}%"><span style="width:${value}%"></span></div>`
+      ).join('');
+      document.getElementById('b1').setAttribute('aria-pressed', i === 0);
+      document.getElementById('b2').setAttribute('aria-pressed', i === 1);
+    }
+    document.getElementById('b1').onclick = () => draw(0);
+    document.getElementById('b2').onclick = () => draw(1);
+    draw(0);
+  </script>
+</body>
+</html>
