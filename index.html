@@ -33,7 +33,9 @@
     footer{background:var(--oscuro);color:var(--blanco)}
     small{color:inherit;opacity:.85}
     a:focus-visible,button:focus-visible{outline:3px solid var(--lavanda);outline-offset:3px}
-  </style>
+  
+:root{--violeta:#563077;--lavanda:#a77aca;--lila:#eee3f6;--oscuro:#261934;--marfil:#fbf8f2;--blanco:#fff;--gold:#f4c98e}body{font:16px/1.65 system-ui,sans-serif}header{padding:22px max(5vw,20px);border-bottom:1px solid #e2d8e6;position:sticky;top:0;z-index:10;background:#fbf8f2f5;backdrop-filter:blur(12px)}.brand{font-size:17px;letter-spacing:2px}nav{gap:16px}nav a{font-weight:600}nav a:hover{color:var(--violeta);text-decoration:underline}section{padding:clamp(50px,7vw,100px) max(5vw,20px);scroll-margin-top:100px}.hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(24px,5vw,80px);align-items:center;background:#291b3a;padding-block:clamp(50px,7vw,100px)}.hero-art{width:100%;height:auto;display:block;border-radius:36px}.hero h1{font-family:Georgia,serif;font-weight:400;letter-spacing:-.06em;font-size:clamp(42px,6vw,83px)}.hero h1 em{color:var(--gold);font-style:italic}.hero p{color:#ded0e9;font-size:18px}.hero .tag{color:var(--gold)}.btn{border-radius:30px;padding:14px 23px;background:var(--gold);font-size:14px}.btn.secondary{background:transparent;color:#fff;border:1px solid #b9a4ca}h2{font-family:Georgia,serif;font-weight:400;letter-spacing:-.035em;font-size:clamp(33px,5vw,56px);max-width:850px;margin:12px 0 24px}.tag{font-weight:700;color:var(--violeta);letter-spacing:2px}.grid{gap:20px}.card{border-radius:22px;padding:26px;border:1px solid #e1d7e8;box-shadow:0 6px 20px #391c4d08}.card h3{font-size:20px;line-height:1.3;margin-top:0}.card p{margin-bottom:0}.card a{font-weight:650;color:var(--violeta)}.soft{background:#eee3f6}.section-art{display:block;margin:24px 0;max-width:600px;width:100%;height:auto}.editorial-band{background:#563077;color:white;padding:40px max(5vw,20px);font:italic clamp(25px,4vw,44px)/1.25 Georgia,serif;text-align:center}.editorial-band small{display:block;font:700 11px/2 system-ui;letter-spacing:3px;margin-top:18px}#investigacion{background:#fff}#investigacion .card{border-top:5px solid #a77aca}#atlas .bar span{background:#775092}#ayuda{background:#eee3f6}footer{padding-block:52px}.notice{border-radius:0 12px 12px 0}svg{max-width:100%}@media(max-width:800px){.hero{grid-template-columns:1fr}.hero-art{max-height:460px}.hero h1{font-size:clamp(42px,10vw,66px)}header{position:static}section{scroll-margin-top:12px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
 </head>
 <body>
   <header>
@@ -49,13 +51,7 @@
     </nav>
   </header>
   <main>
-    <section class="hero">
-      <div class="tag">Matamoros · Tamaulipas · México</div>
-      <h1>La violencia no tiene fronteras.<br>La transformación tampoco.</h1>
-      <p>Investigación, estadística, educación y acción comunitaria para contribuir a una vida libre de violencia contra las mujeres.</p>
-      <a class="btn" href="#atlas">Explorar observatorio</a>
-      <a class="btn" href="#comunidad">Conocer programas</a>
-    </section>
+    <section class="hero"><div><div class="tag">Matamoros · Tamaulipas · México</div><h1>El futuro se escribe <em>en violeta.</em></h1><p>Investigamos para comprender. Educamos para prevenir. Transformamos para construir una vida libre de violencia contra las mujeres.</p><a class="btn" href="#investigacion">Explorar investigación →</a><a class="btn secondary" href="#comunidad">Conocer programas</a></div><svg class="hero-art" viewBox="0 0 540 560" role="img" aria-label="Ilustración original de tres mujeres unidas, con formas de horizonte y círculos que simbolizan comunidad" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="sky" x2="1" y2="1"><stop stop-color="#d9b9ef"/><stop offset="1" stop-color="#9a70bd"/></linearGradient><pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.4" fill="#fff" opacity=".4"/></pattern></defs><rect width="540" height="560" rx="34" fill="url(#sky)"/><circle cx="370" cy="140" r="116" fill="#f5d49e"/><path d="M0 370Q150 240 300 370T540 310V560H0" fill="#7e4e9f"/><path d="M0 455Q170 350 340 450T540 410V560H0" fill="#39254f"/><rect width="540" height="560" fill="url(#dots)"/><g stroke="#39254f" stroke-width="5" stroke-linecap="round"><path d="M35 560V392Q35 323 110 320H158Q223 327 225 392V560" fill="#ed9d86"/><path d="M80 301Q44 250 77 197Q102 156 145 175Q191 176 204 229L197 307Z" fill="#342338"/><ellipse cx="137" cy="257" rx="47" ry="64" fill="#b77759"/><path d="M94 230Q146 226 183 199Q213 236 187 276" fill="#342338"/><path d="M181 560V365Q181 300 256 293H298Q370 301 372 365V560" fill="#f5d49e"/><path d="M223 272Q188 230 210 166Q229 109 283 122Q346 127 351 194L342 276Z" fill="#36243c"/><ellipse cx="280" cy="211" rx="51" ry="68" fill="#e1aa85"/><path d="M230 177Q275 192 328 149Q350 189 331 231" fill="#36243c"/><path d="M327 560V401Q327 332 403 322H451Q518 332 521 401V560" fill="#b9d8c0"/><path d="M370 314Q340 251 365 207Q397 160 450 184Q495 195 499 257L489 315Z" fill="#39254f"/><ellipse cx="430" cy="260" rx="48" ry="64" fill="#84533f"/><path d="M384 233Q435 231 474 204Q499 243 476 280" fill="#39254f"/></g><g fill="none" stroke="#fff" opacity=".7"><circle cx="270" cy="280" r="245" stroke-dasharray="3 12"/><path d="M32 70H154M93 9V131M422 477H508M465 434V520" stroke-width="2"/></g><text x="28" y="35" font-family="system-ui" font-size="12" letter-spacing="3" fill="#39254f">DIGNIDAD · VOZ · FUTURO</text></svg></section><div class="editorial-band">Conocimiento que trasciende fronteras.<small>INVESTIGAR · PREVENIR · EMPODERAR · TRANSFORMAR</small></div>
     <section id="nosotros">
       <div class="tag">Nuestra misión</div>
       <h2>Conocimiento que trasciende fronteras.</h2>
@@ -80,7 +76,7 @@
     </section>
     <section id="atlas">
       <div class="tag">Atlas Violeta</div>
-      <h2>Observatorio estadístico</h2>
+      <h2>Los datos también cuentan historias.</h2><div class="section-art"><svg viewBox="0 0 600 210" role="img" aria-label="Ilustración de datos y conexiones"><rect width="600" height="210" rx="14" fill="#e7d7f5"/><g fill="#68418a"><rect x="85" y="100" width="58" height="76" rx="6"/><rect x="160" y="60" width="58" height="116" rx="6"/><rect x="235" y="85" width="58" height="91" rx="6"/><rect x="310" y="27" width="58" height="149" rx="6"/></g><path d="M60 154L190 42 265 75 345 15 490 100" stroke="#ba674f" stroke-width="5" fill="none" stroke-linecap="round"/><circle cx="490" cy="100" r="34" fill="#f4c98e"/><circle cx="490" cy="100" r="60" fill="none" stroke="#68418a" stroke-dasharray="4 7"/></svg></div>
       <p class="notice"><strong>Datos de demostración:</strong> las cifras siguientes son ficticias y se muestran únicamente para probar el diseño. No representan a Matamoros ni resultados de una investigación.</p>
       <button id="b1" aria-pressed="true">Ejemplo de encuesta</button>
       <button id="b2" aria-pressed="false">Ejemplo de taller</button>
@@ -101,7 +97,7 @@
     </section>
     <section id="comunidad" class="soft">
       <div class="tag">Territorio Violeta</div>
-      <h2>De los datos a la acción</h2>
+      <h2>De los datos a la acción</h2><div class="section-art"><svg viewBox="0 0 600 210" role="img" aria-label="Ilustración de manos y comunidad conectada"><rect width="600" height="210" rx="14" fill="#f1d2bd"/><circle cx="300" cy="106" r="76" fill="#f8e7c6"/><g fill="none" stroke="#775092" stroke-width="39" stroke-linecap="round"><path d="M55 170Q135 30 265 106"/><path d="M545 170Q465 30 335 106"/></g><g fill="#a96950"><circle cx="275" cy="104" r="30"/><circle cx="325" cy="104" r="30"/></g><g stroke="#775092" stroke-width="2" fill="none"><circle cx="300" cy="106" r="95" stroke-dasharray="4 7"/><path d="M280 15H320M300 0V30"/></g></svg></div>
       <div class="grid">
         <article class="card"><h3>Raíces Violetas</h3><p>Programa propuesto para fortalecer autoestima, autonomía, toma de decisiones y participación de las mujeres en la familia y la sociedad.</p></article>
         <article class="card"><h3>Generación Violeta</h3><p>Prevención de la violencia y construcción de relaciones saludables entre jóvenes.</p></article>
